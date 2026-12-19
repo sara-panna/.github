@@ -1,8 +1,12 @@
 # Sara Panna
 
-**サラ言語は、左から右へ書くパイプライン中心の言語です。**  
+**サラ言語は、左から右へ、処理を順番につなげて書く言語です。**  
 紙に手で書くときは「さらさら記法」で。  
 Sara is a pipeline-first language. Experimental.
+
+```
+xs -> keep (_ mod 2 = 0)?     (* 偶数だけ残す *)
+```
 
 👉 はじめての人は **[sara-lang](https://github.com/sara-panna/sara-lang)** へ / Start here
 
